@@ -1,0 +1,16 @@
+C:\Users\VictorR\source\repos\laboratorio1\laboratorio1\bin\Debug\net8.0-windows\laboratorio1.exe
+C:\Users\VictorR\source\repos\laboratorio1\laboratorio1\bin\Debug\net8.0-windows\laboratorio1.deps.json
+C:\Users\VictorR\source\repos\laboratorio1\laboratorio1\bin\Debug\net8.0-windows\laboratorio1.runtimeconfig.json
+C:\Users\VictorR\source\repos\laboratorio1\laboratorio1\bin\Debug\net8.0-windows\laboratorio1.dll
+C:\Users\VictorR\source\repos\laboratorio1\laboratorio1\bin\Debug\net8.0-windows\laboratorio1.pdb
+C:\Users\VictorR\source\repos\laboratorio1\laboratorio1\obj\Debug\net8.0-windows\laboratorio1.Form1.resources
+C:\Users\VictorR\source\repos\laboratorio1\laboratorio1\obj\Debug\net8.0-windows\laboratorio1.vbproj.GenerateResource.cache
+C:\Users\VictorR\source\repos\laboratorio1\laboratorio1\obj\Debug\net8.0-windows\laboratorio1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VictorR\source\repos\laboratorio1\laboratorio1\obj\Debug\net8.0-windows\laboratorio1.AssemblyInfoInputs.cache
+C:\Users\VictorR\source\repos\laboratorio1\laboratorio1\obj\Debug\net8.0-windows\laboratorio1.AssemblyInfo.vb
+C:\Users\VictorR\source\repos\laboratorio1\laboratorio1\obj\Debug\net8.0-windows\laboratorio1.vbproj.CoreCompileInputs.cache
+C:\Users\VictorR\source\repos\laboratorio1\laboratorio1\obj\Debug\net8.0-windows\laboratorio1.dll
+C:\Users\VictorR\source\repos\laboratorio1\laboratorio1\obj\Debug\net8.0-windows\refint\laboratorio1.dll
+C:\Users\VictorR\source\repos\laboratorio1\laboratorio1\obj\Debug\net8.0-windows\laboratorio1.pdb
+C:\Users\VictorR\source\repos\laboratorio1\laboratorio1\obj\Debug\net8.0-windows\laboratorio1.genruntimeconfig.cache
+C:\Users\VictorR\source\repos\laboratorio1\laboratorio1\obj\Debug\net8.0-windows\ref\laboratorio1.dll
